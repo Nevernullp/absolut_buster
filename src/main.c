@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+#include "buster.h"
 int main(void){
 	int opcao;
 	do{
